@@ -8,7 +8,7 @@ import p6 from "@/assets/project-6.jpg";
 const projects = [
   { img: p1, name: "Residential", category: "Interior · Chennai", year: "2024", h: "h-[420px] md:h-[520px]" },
   { img: p2, name: "Monochrome Living", category: "Interior · Chennai", year: "2024", h: "h-[420px] md:h-[420px]" },
-  { img: p3, name: "Linden Kitchen", category: "Interiors", year: "2025", h: "h-[420px] md:h-[600px]" },
+  { img: p3, name: "Warm Wood Kitchen", category: "Interiors", year: "2025", h: "h-[420px] md:h-[600px]" },
   { img: p4, name: "Marble & Wood Foyer", category: "Luxury Interiors", year: "2026", h: "h-[420px] md:h-[420px]" },
   { img: p5, name: "Elegant Work Studio", category: "Interiors", year: "2025", h: "h-[420px] md:h-[520px]" },
   { img: p6, name: "Rooftop Terrace Lounge", category: "Outdoor Design", year: "2026", h: "h-[420px] md:h-[480px]" },
