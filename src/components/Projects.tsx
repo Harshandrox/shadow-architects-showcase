@@ -8,9 +8,9 @@ import p6 from "@/assets/project-6.jpg";
 const projects = [
   { img: p1, name: "Residential", category: "Interior · Chennai", year: "2024", h: "h-[420px] md:h-[520px]" },
   { img: p2, name: "Monochrome Living", category: "Interior · Chennai", year: "2024", h: "h-[420px] md:h-[420px]" },
-  { img: p3, name: "Mira Boutique Hotel", category: "Hospitality", year: "2023", h: "h-[420px] md:h-[600px]" },
-  { img: p4, name: "Olive Grove Estate", category: "Landscape", year: "2023", h: "h-[420px] md:h-[420px]" },
-  { img: p5, name: "Linden Kitchen", category: "Interiors", year: "2025", h: "h-[420px] md:h-[520px]" },
+  { img: p3, name: "Linden Kitchen", category: "Interiors", year: "2025", h: "h-[420px] md:h-[600px]" },
+  { img: p4, name: "Marble & Wood Foyer", category: "Luxury Interiors", year: "2026", h: "h-[420px] md:h-[420px]" },
+  { img: p5, name: "Elegant Work Studio", category: "Interiors", year: "2025", h: "h-[420px] md:h-[520px]" },
   { img: p6, name: "Terracotta Stairwell", category: "Architecture", year: "2025", h: "h-[420px] md:h-[480px]" },
 ];
 
