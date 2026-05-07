@@ -6,7 +6,7 @@ import p5 from "@/assets/project-5.jpg";
 import p6 from "@/assets/project-6.jpg";
 
 const projects = [
-  { img: p1, name: "Casa Aranya", category: "Residential", year: "2024", h: "h-[420px] md:h-[520px]" },
+  { img: p1, name: "Residential", category: "Interior · Chennai", year: "2024", h: "h-[420px] md:h-[520px]" },
   { img: p2, name: "The Arched Living", category: "Interiors", year: "2024", h: "h-[420px] md:h-[420px]" },
   { img: p3, name: "Mira Boutique Hotel", category: "Hospitality", year: "2023", h: "h-[420px] md:h-[600px]" },
   { img: p4, name: "Olive Grove Estate", category: "Landscape", year: "2023", h: "h-[420px] md:h-[420px]" },
