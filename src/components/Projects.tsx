@@ -11,7 +11,7 @@ const projects = [
   { img: p3, name: "Linden Kitchen", category: "Interiors", year: "2025", h: "h-[420px] md:h-[600px]" },
   { img: p4, name: "Marble & Wood Foyer", category: "Luxury Interiors", year: "2026", h: "h-[420px] md:h-[420px]" },
   { img: p5, name: "Elegant Work Studio", category: "Interiors", year: "2025", h: "h-[420px] md:h-[520px]" },
-  { img: p6, name: "Terracotta Stairwell", category: "Architecture", year: "2025", h: "h-[420px] md:h-[480px]" },
+  { img: p6, name: "Rooftop Terrace Lounge", category: "Outdoor Design", year: "2026", h: "h-[420px] md:h-[480px]" },
 ];
 
 const Projects = () => {
